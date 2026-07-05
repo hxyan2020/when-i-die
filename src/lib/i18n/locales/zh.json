@@ -1,0 +1,252 @@
+{
+  "app": {
+    "name": "When I Die",
+    "tagline": "清晰而有尊严地规划您的临终愿望",
+    "disclaimer": "本工具提供规划指导，非法律建议。请咨询您所在司法管辖区的专业人士。"
+  },
+  "nav": {
+    "home": "首页",
+    "create": "创建愿望",
+    "dashboard": "我的愿望",
+    "registry": "公开登记",
+    "settings": "设置",
+    "login": "登录",
+    "logout": "退出",
+    "register": "注册"
+  },
+  "home": {
+    "heroTitle": "您的愿望，被记录和尊重",
+    "heroSubtitle": "规划生命尽头如何被照顾、身后如何处理、财物如何分配，以及您想留下的遗产。",
+    "getStarted": "开始规划",
+    "viewRegistry": "浏览公开登记",
+    "features": {
+      "plan": {
+        "title": "规划每个细节",
+        "desc": "记录何时放弃治疗、身后如何处理、财物和金钱的去向。"
+      },
+      "legal": {
+        "title": "本地法律指导",
+        "desc": "获取有关预立医疗指示、遗嘱、公证和冲突解决的具体司法管辖区指导。"
+      },
+      "share": {
+        "title": "分享或保密",
+        "desc": "将愿望发布到公开登记或保持私密。随时下载可打印的PDF。"
+      }
+    },
+    "modifyReminder": "创建后您可以随时修改您的临终愿望。生活在变化——您的计划也应如此。"
+  },
+  "onboarding": {
+    "title": "开始之前",
+    "subtitle": "请告诉我们您的国籍和预期去世地点，我们将提供相关法律指导。",
+    "citizenship": "国籍",
+    "countryOfDeath": "预期去世国家",
+    "selectCountry": "选择国家...",
+    "continue": "继续规划",
+    "legalTitle": "针对您情况的法律指导",
+    "citizenshipLaws": "国籍法律 ({country})",
+    "deathCountryLaws": "去世地法律 ({country})",
+    "crossBorder": "跨境考虑",
+    "advanceDirectives": "预立医疗指示与临终关怀",
+    "bodyDisposition": "遗体处理与捐赠",
+    "estateAndWill": "遗产、遗嘱与继承",
+    "notarization": "公证与正式要求",
+    "conflictRemedies": "冲突解决",
+    "effectiveness": "使您的愿望具有法律效力",
+    "additionalNotes": "重要说明",
+    "modifyReminder": "请记住：创建后您可以随时修改临终愿望。"
+  },
+  "create": {
+    "title": "创建您的临终愿望",
+    "step": "第 {current} 步，共 {total} 步",
+    "save": "保存临终愿望",
+    "saving": "保存中...",
+    "saved": "临终愿望保存成功！",
+    "sections": {
+      "giveUp": {
+        "title": "何时应放弃治疗？",
+        "desc": "在什么情况下，亲人和医护人员应停止积极抢救？"
+      },
+      "afterDeath": {
+        "title": "身后希望如何处理",
+        "desc": "去世后您的遗体应如何处理？"
+      },
+      "belongings": {
+        "title": "财物去向",
+        "desc": "个人物品、家居用品和纪念品应给谁？"
+      },
+      "money": {
+        "title": "金钱去向",
+        "desc": "金融资产、账户和财产应如何分配？"
+      },
+      "legacy": {
+        "title": "想留下什么",
+        "desc": "给所爱之人的笔记、信件、未完成的愿望和信息。"
+      }
+    },
+    "customPlaceholder": "在此描述您自己的愿望...",
+    "selectOneOrMore": "选择一个或多个选项，或自行填写。",
+    "next": "下一步",
+    "back": "上一步",
+    "review": "审查并保存"
+  },
+  "options": {
+    "other": "其他（自行填写）",
+    "giveUp": {
+      "cantTalk": "无法有意义地交流时",
+      "cantBowel": "无法自理大小便时",
+      "cantFeed": "无法自行进食时",
+      "persistentVegetative": "持续植物状态且无恢复希望",
+      "terminalIllness": "绝症且无合理康复希望",
+      "severePain": "疼痛无法有效控制时"
+    },
+    "afterDeath": {
+      "cremationUrn": "火化并将骨灰放入骨灰盒",
+      "buriedTree": "埋葬在树下（绿色殡葬）",
+      "medicalDonation": "捐赠给医学用途或器官捐献",
+      "naturalBurial": "自然葬，不使用防腐剂",
+      "seaBurial": "撒入大海或自然环境中"
+    },
+    "belongings": {
+      "children": "分配给我的子女",
+      "church": "捐赠给我的教会或宗教团体",
+      "charity": "捐赠给慈善机构",
+      "friends": "赠予亲密朋友和家人"
+    },
+    "money": {
+      "children": "分配给我的子女",
+      "spouse": "留给我的配偶或伴侣",
+      "charity": "捐赠给慈善机构",
+      "trust": "放入信托",
+      "other": "其他安排（请说明）"
+    },
+    "legacy": {
+      "notes": "个人笔记和信息",
+      "unfinishedWishes": "未完成的愿望和遗愿清单",
+      "letters": "给特定人的信件",
+      "photos": "相册和数字记忆"
+    }
+  },
+  "tooltips": {
+    "other": "填写您自己的偏好，将包含在您的临终愿望文件中。",
+    "giveUp": {
+      "cantTalk": "包括无法说话、写字或回答问题。通常是停止生命维持治疗的关键门槛。",
+      "cantBowel": "基本身体机能丧失可能意味着生活质量严重下降。请与医疗代理人讨论。",
+      "cantFeed": "当人工营养是唯一维持手段时，您可能希望根据预立指示拒绝。",
+      "persistentVegetative": "有觉醒但无意识的状態。许多预立指示专门涉及这种情况。",
+      "terminalIllness": "医生确认绝症、预期寿命有限且无有效治疗方法。",
+      "severePain": "尽管尽力进行姑息治疗，疼痛仍无法有效控制。"
+    },
+    "afterDeath": {
+      "cremationUrn": "遗体火化，骨灰保存在骨灰盒中。家人可依法保留、埋葬或撒放。",
+      "buriedTree": "环保殡葬，遗骸滋养树木。也称为绿色或自然葬。",
+      "medicalDonation": "遗体或器官用于移植、研究或医学教育。大多数国家需提前登记。",
+      "naturalBurial": "不使用防腐剂，以可降解容器埋葬。仅在指定场所允许。",
+      "seaBurial": "骨灰或遗体撒入大海。受海事和环境法规管辖。"
+    },
+    "belongings": {
+      "children": "个人物品分配给子女，平均分配或按自定义说明分配。",
+      "church": "物品捐赠给宗教机构——家具、书籍、衣物或贵重物品。",
+      "charity": "物品出售或捐赠，收益用于慈善事业。",
+      "friends": "特定物品赠予家庭以外的朋友、邻居或亲人。"
+    },
+    "money": {
+      "children": "金融资产按遗嘱或无遗嘱继承法分配。在自定义说明中指定比例。",
+      "spouse": "资产转移给在世的配偶或伴侣，受当地继承法约束。",
+      "charity": "部分或全部遗产捐赠给注册慈善机构。",
+      "trust": "由受托人管理资产，随时间分配给受益人——适用于未成年子女。",
+      "other": "任何其他安排——请说明具体遗赠或条件。"
+    },
+    "legacy": {
+      "notes": "给亲人的书面信息、人生经验或指示。",
+      "unfinishedWishes": "您希望完成的事情——想去的地方、待完成的项目、待传承的梦想。",
+      "letters": "去世后才能拆阅的个人信件。",
+      "photos": "关于保存和分享相册、视频和数字档案的指示。"
+    }
+  },
+  "dashboard": {
+    "title": "我的临终愿望",
+    "empty": "您还没有创建任何临终愿望。",
+    "createFirst": "创建第一个愿望",
+    "edit": "编辑",
+    "publish": "发布",
+    "unpublish": "从公开中移除",
+    "download": "下载PDF",
+    "downloadBlank": "下载空白规划PDF",
+    "delete": "删除",
+    "confirmDelete": "确定要删除这个临终愿望吗？",
+    "published": "已发布",
+    "private": "私密",
+    "lastUpdated": "最后更新：{date}",
+    "created": "创建时间：{date}"
+  },
+  "publish": {
+    "title": "发布到公开登记",
+    "subtitle": "选择要公开分享的信息。您可以随时从公开显示中移除。",
+    "name": "显示名称",
+    "selfie": "自拍照",
+    "countryOfResidence": "居住国家",
+    "age": "年龄",
+    "uploadPhoto": "上传照片",
+    "publishBtn": "立即发布",
+    "cancel": "取消",
+    "optional": "所有字段均为可选"
+  },
+  "registry": {
+    "title": "公开登记",
+    "subtitle": "社区成员自愿分享的临终愿望",
+    "empty": "尚无已发布的临终愿望。",
+    "viewDetails": "查看详情",
+    "age": "{age} 岁",
+    "from": "来自 {country}"
+  },
+  "settings": {
+    "title": "偏好设置",
+    "account": "账户",
+    "email": "电子邮件",
+    "password": "密码",
+    "newPassword": "新密码",
+    "confirmPassword": "确认密码",
+    "changePassword": "更改密码",
+    "language": "语言",
+    "languageDesc": "选择您偏好的系统语言",
+    "save": "保存更改",
+    "loginTitle": "登录",
+    "registerTitle": "创建账户",
+    "loginBtn": "登录",
+    "registerBtn": "注册",
+    "forgotPassword": "重置密码",
+    "resetPassword": "重置密码",
+    "resetDesc": "输入您的电子邮件和新密码进行重置。",
+    "noAccount": "没有账户？",
+    "hasAccount": "已有账户？",
+    "success": "设置保存成功",
+    "passwordMismatch": "密码不匹配",
+    "passwordChanged": "密码更改成功"
+  },
+  "wish": {
+    "citizenship": "国籍",
+    "countryOfDeath": "去世国家",
+    "giveUp": "何时放弃",
+    "afterDeath": "身后处理",
+    "belongings": "财物",
+    "money": "金钱",
+    "legacy": "遗产"
+  },
+  "common": {
+    "loading": "加载中...",
+    "error": "出了点问题",
+    "retry": "重试",
+    "close": "关闭",
+    "confirm": "确认",
+    "cancel": "取消",
+    "required": "必填",
+    "optional": "可选"
+  },
+  "pdf": {
+    "title": "临终愿望规划文件",
+    "blankTitle": "空白临终愿望规划表格",
+    "generatedBy": "由 When I Die 生成",
+    "date": "日期：{date}",
+    "instructions": "在每个部分填写您的个人愿望。请咨询法律专业人士以确保可执行性。"
+  }
+}

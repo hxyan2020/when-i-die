@@ -1,0 +1,252 @@
+{
+  "app": {
+    "name": "When I Die",
+    "tagline": "Plan your end-of-life wishes with clarity and dignity",
+    "disclaimer": "This tool provides planning guidance, not legal advice. Consult qualified professionals in your jurisdiction."
+  },
+  "nav": {
+    "home": "Home",
+    "create": "Create Wish",
+    "dashboard": "My Wishes",
+    "registry": "Public Registry",
+    "settings": "Settings",
+    "login": "Log In",
+    "logout": "Log Out",
+    "register": "Register"
+  },
+  "home": {
+    "heroTitle": "Your wishes, documented and honored",
+    "heroSubtitle": "Plan how you wish to be cared for at life's end, what happens to your body, your belongings, and the legacy you leave behind.",
+    "getStarted": "Begin Planning",
+    "viewRegistry": "Browse Public Registry",
+    "features": {
+      "plan": {
+        "title": "Plan Every Detail",
+        "desc": "Document when to let go, how you wish to be treated after death, and where your belongings and money should go."
+      },
+      "legal": {
+        "title": "Local Legal Guidance",
+        "desc": "Receive jurisdiction-specific guidance on advance directives, wills, notarization, and conflict resolution."
+      },
+      "share": {
+        "title": "Share or Keep Private",
+        "desc": "Publish your wishes to the public registry or keep them private. Download a printable PDF anytime."
+      }
+    },
+    "modifyReminder": "You can always modify your death wishes after creation. Life changes — your plan should too."
+  },
+  "onboarding": {
+    "title": "Before We Begin",
+    "subtitle": "Tell us about your citizenship and where you expect to be when you pass. We'll provide relevant legal guidance.",
+    "citizenship": "Citizenship",
+    "countryOfDeath": "Likely Country of Death",
+    "selectCountry": "Select a country...",
+    "continue": "Continue to Planning",
+    "legalTitle": "Legal Guidance for Your Situation",
+    "citizenshipLaws": "Citizenship Laws ({country})",
+    "deathCountryLaws": "Laws at Place of Death ({country})",
+    "crossBorder": "Cross-Border Considerations",
+    "advanceDirectives": "Advance Directives & End-of-Life Care",
+    "bodyDisposition": "Body Disposition & Donation",
+    "estateAndWill": "Estate, Will & Inheritance",
+    "notarization": "Notarization & Formal Requirements",
+    "conflictRemedies": "Conflict Resolution",
+    "effectiveness": "Making Your Wishes Legally Effective",
+    "additionalNotes": "Important Notes",
+    "modifyReminder": "Remember: you can modify your death wishes at any time after creation."
+  },
+  "create": {
+    "title": "Create Your Death Wish",
+    "step": "Step {current} of {total}",
+    "save": "Save Death Wish",
+    "saving": "Saving...",
+    "saved": "Death wish saved successfully!",
+    "sections": {
+      "giveUp": {
+        "title": "When Should People Give Up on Me?",
+        "desc": "Under what circumstances should loved ones and medical professionals stop aggressive treatment?"
+      },
+      "afterDeath": {
+        "title": "How I Wish to Be Treated After Death",
+        "desc": "What should happen to your body after you pass?"
+      },
+      "belongings": {
+        "title": "Where My Belongings Go",
+        "desc": "Who should receive your personal possessions, home contents, and sentimental items?"
+      },
+      "money": {
+        "title": "Where My Money Goes",
+        "desc": "How should your financial assets, accounts, and property be distributed?"
+      },
+      "legacy": {
+        "title": "What I Want to Leave Behind",
+        "desc": "Notes, letters, unfinished wishes, and messages for those you love."
+      }
+    },
+    "customPlaceholder": "Describe your own wishes here...",
+    "selectOneOrMore": "Select one or more options, or write your own.",
+    "next": "Next",
+    "back": "Back",
+    "review": "Review & Save"
+  },
+  "options": {
+    "other": "Other (specify your own)",
+    "giveUp": {
+      "cantTalk": "When I can no longer communicate meaningfully",
+      "cantBowel": "When I cannot manage my own bowel movements",
+      "cantFeed": "When I cannot feed myself",
+      "persistentVegetative": "Persistent vegetative state with no recovery expected",
+      "terminalIllness": "Terminal illness with no reasonable hope of recovery",
+      "severePain": "When pain cannot be adequately managed"
+    },
+    "afterDeath": {
+      "cremationUrn": "Cremated and ashes placed in an urn",
+      "buriedTree": "Buried under or near a tree (green burial)",
+      "medicalDonation": "Donated to medical science or organ donation",
+      "naturalBurial": "Natural burial without embalming",
+      "seaBurial": "Scattered at sea or in nature"
+    },
+    "belongings": {
+      "children": "Distributed among my children",
+      "church": "Donated to my church or religious community",
+      "charity": "Donated to charity",
+      "friends": "Given to close friends and loved ones"
+    },
+    "money": {
+      "children": "Divided among my children",
+      "spouse": "Left to my spouse or partner",
+      "charity": "Donated to charity",
+      "trust": "Placed in a trust",
+      "other": "Other arrangement (specify)"
+    },
+    "legacy": {
+      "notes": "Personal notes and messages",
+      "unfinishedWishes": "Unfinished wishes and bucket list items",
+      "letters": "Letters to specific people",
+      "photos": "Photo albums and digital memories"
+    }
+  },
+  "tooltips": {
+    "other": "Write your own custom preference. This will be included in your death wish document.",
+    "giveUp": {
+      "cantTalk": "Includes inability to speak, write, or respond to questions. Often a key threshold for withdrawing life support.",
+      "cantBowel": "Loss of basic bodily functions may indicate severely diminished quality of life. Discuss with your healthcare proxy.",
+      "cantFeed": "When artificial nutrition is the only means of sustenance, you may wish to refuse it per your advance directive.",
+      "persistentVegetative": "A state of wakefulness without awareness. Many advance directives specifically address this condition.",
+      "terminalIllness": "When doctors confirm a terminal diagnosis with limited life expectancy and no effective treatment.",
+      "severePain": "When pain management fails despite best palliative care efforts."
+    },
+    "afterDeath": {
+      "cremationUrn": "Body is cremated; ashes kept in an urn. Family may keep, bury, or scatter ashes per local law.",
+      "buriedTree": "Eco-friendly burial where remains nourish a tree. Also called green or natural burial.",
+      "medicalDonation": "Body or organs donated for transplantation, research, or medical education. Requires advance registration in most countries.",
+      "naturalBurial": "Burial without embalming chemicals in a biodegradable container. Allowed in designated sites.",
+      "seaBurial": "Ashes or body released at sea. Regulated by maritime and environmental laws."
+    },
+    "belongings": {
+      "children": "Personal items divided among children, either equally or as you specify in custom notes.",
+      "church": "Items donated to religious institution — furniture, books, clothing, or valuables.",
+      "charity": "Possessions sold or donated with proceeds going to charitable causes.",
+      "friends": "Specific items gifted to friends, neighbors, or loved ones outside the family."
+    },
+    "money": {
+      "children": "Financial assets divided per your will or intestacy laws. Specify proportions in custom notes.",
+      "spouse": "Assets transfer to surviving spouse or partner, subject to local inheritance law.",
+      "charity": "Portion or entirety of estate donated to registered charities.",
+      "trust": "Assets managed by a trustee for beneficiaries over time — useful for minor children.",
+      "other": "Any other arrangement — specify details such as specific bequests or conditions."
+    },
+    "legacy": {
+      "notes": "Written messages, life lessons, or instructions for loved ones.",
+      "unfinishedWishes": "Things you hoped to do — places to visit, projects to complete, dreams to carry forward.",
+      "letters": "Personal letters to be opened after your passing.",
+      "photos": "Instructions for preserving and sharing photo albums, videos, and digital archives."
+    }
+  },
+  "dashboard": {
+    "title": "My Death Wishes",
+    "empty": "You haven't created any death wishes yet.",
+    "createFirst": "Create Your First Wish",
+    "edit": "Edit",
+    "publish": "Publish",
+    "unpublish": "Remove from Public",
+    "download": "Download PDF",
+    "downloadBlank": "Download Blank Planning PDF",
+    "delete": "Delete",
+    "confirmDelete": "Are you sure you want to delete this death wish?",
+    "published": "Published",
+    "private": "Private",
+    "lastUpdated": "Last updated: {date}",
+    "created": "Created: {date}"
+  },
+  "publish": {
+    "title": "Publish to Public Registry",
+    "subtitle": "Choose what information to share publicly. You can remove your wish from public display at any time.",
+    "name": "Display Name",
+    "selfie": "Selfie / Photo",
+    "countryOfResidence": "Country of Residence",
+    "age": "Age",
+    "uploadPhoto": "Upload Photo",
+    "publishBtn": "Publish Now",
+    "cancel": "Cancel",
+    "optional": "All fields are optional"
+  },
+  "registry": {
+    "title": "Public Registry",
+    "subtitle": "Death wishes shared voluntarily by community members",
+    "empty": "No published death wishes yet.",
+    "viewDetails": "View Details",
+    "age": "Age {age}",
+    "from": "From {country}"
+  },
+  "settings": {
+    "title": "Preferences",
+    "account": "Account",
+    "email": "Email",
+    "password": "Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "changePassword": "Change Password",
+    "language": "Language",
+    "languageDesc": "Choose your preferred system language",
+    "save": "Save Changes",
+    "loginTitle": "Log In",
+    "registerTitle": "Create Account",
+    "loginBtn": "Log In",
+    "registerBtn": "Register",
+    "forgotPassword": "Reset Password",
+    "resetPassword": "Reset Password",
+    "resetDesc": "Enter your email and new password to reset.",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "success": "Settings saved successfully",
+    "passwordMismatch": "Passwords do not match",
+    "passwordChanged": "Password changed successfully"
+  },
+  "wish": {
+    "citizenship": "Citizenship",
+    "countryOfDeath": "Country of Death",
+    "giveUp": "When to Give Up",
+    "afterDeath": "After Death Treatment",
+    "belongings": "Belongings",
+    "money": "Money",
+    "legacy": "Legacy"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "close": "Close",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "pdf": {
+    "title": "Death Wish Planning Document",
+    "blankTitle": "Blank Death Wish Planning Form",
+    "generatedBy": "Generated by When I Die",
+    "date": "Date: {date}",
+    "instructions": "Fill in each section with your personal wishes. Consult a legal professional to ensure enforceability."
+  }
+}
